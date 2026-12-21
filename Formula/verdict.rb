@@ -1,26 +1,26 @@
 class Verdict < Formula
   desc "Verifiable <1% noise bare-metal A/B benchmarking CLI"
   homepage "https://verdict.build"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/verdict-build/cli/releases/download/v0.2.1/verdict-darwin-arm64"
-      sha256 "53a989df411a92dc8a43b5934d2fe60d679c98961903466ebe271ec64ff524a1"
+      url "https://github.com/verdict-build/cli/releases/download/v0.3.0/verdict-darwin-arm64"
+      sha256 "5acf83ff2fd7cb026d7d410d23fb1ac93d22d90065d51b16745b789d337a7584"
     else
-      url "https://github.com/verdict-build/cli/releases/download/v0.2.1/verdict-darwin-x86_64"
-      sha256 "09eb42d29c90ffa6fb9a9fd02c23c0696580493e32c88a483bc1585b6fa11fcd"
+      url "https://github.com/verdict-build/cli/releases/download/v0.3.0/verdict-darwin-x86_64"
+      sha256 "7c76d99e4cb62bccb1c859f0effd2fe89916df604ef2f370a991f1b7a1b172e4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/verdict-build/cli/releases/download/v0.2.1/verdict-linux-arm64"
-      sha256 "b5d82ab10bcfea85e7bc6696b09af9f704a23686e64c9038e81a199b7be76f9d"
+      url "https://github.com/verdict-build/cli/releases/download/v0.3.0/verdict-linux-arm64"
+      sha256 "b12da2a0b9624b2730bed17605850890e86ae29aed488f77bcae72f04cba6b9f"
     else
-      url "https://github.com/verdict-build/cli/releases/download/v0.2.1/verdict-linux-x86_64"
-      sha256 "b5ae8f3c61da92c59b0a70907d7faf0570f2a5f86c4e37f145e87d07518017bf"
+      url "https://github.com/verdict-build/cli/releases/download/v0.3.0/verdict-linux-x86_64"
+      sha256 "98d93988c07942c47e4e7bf675aba7d3af998d121e40e0810c4e22292fb59ca8"
     end
   end
 
